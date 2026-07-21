@@ -1,0 +1,4 @@
+1000,Azeezat,21,CSC,4.83,500,odetolaazeezat2021@gmail.com
+1001,Tomiwa,23,HSD,4.78,500,tomiwaoluwa@gmail.com
+1003,Bolu,19,Biology,3.79,300,bolu@proton.me
+1005,John Boluwatife,23,English,4.41,400,john@atom.com
